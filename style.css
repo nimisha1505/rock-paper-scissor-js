@@ -1,0 +1,128 @@
+:root {
+    --bg: #111827;
+    --card: #1f2937;
+    --accent: #38bdf8;
+    --text: #f3f4f6;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    margin: 20;
+}
+
+.header-container {
+    border: 1px solid #374151;
+    background: #0f172a;
+    padding: 10px 50px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+}
+
+/* Container for the whole score section */
+.score-board {
+    display: flex;             /* Aligns items in a row */
+    align-items: center;       /* Centers items vertically */
+    justify-content: center;   /* Centers the whole group horizontally */
+    gap: 30px;                 /* Space between You, VS, and Computer */
+    margin-top: 20px;
+    margin-bottom: 50px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.player-label {
+    background-color: #334155; /* Dark grayish-blue background */
+    color: white;
+    padding: 15px 25px;
+    border-radius: 12px;       /* Rounded corners */
+    border: 1px solid #475569; /* Subtle border */
+    font-weight: bold;
+    font-size: 1.1rem;
+    min-width: 120px;          /* Keeps the boxes a consistent size */
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Styling the number (span) inside the player labels */
+.player-label span {
+    display: block;            /* Puts the number on a new line below the text */
+    font-size: 2rem;           /* Makes the score big */
+    color: #38bdf8;            /* Bright blue color for the score */
+    margin-top: 5px;
+}
+
+/* The "VS" text in the middle */
+.vs-circle {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #94a3b8;            /* Muted gray color */
+    font-style: italic;
+    text-shadow: 2px 2px 0px rgba(0,0,0,0.2);
+}
+
+.game-actions {
+    display: flex;
+    gap: 20px;
+}
+
+.choice-btn {
+    background: var(--card);
+    border: 3px solid var(--accent);
+    border-radius: 20px;
+    padding: 25px;
+    cursor: pointer;
+    width: 140px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.2);
+}
+
+.choice-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.5);
+}
+
+.icon {
+    display: block;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.label {
+    color: var(--accent);
+    font-weight: bold;
+    display: block;
+}
+
+.status-box {
+    margin-top: 40px;
+    background: rgba(31, 41, 55, 0.5);
+    padding: 5px 30px;
+    border-radius: 20px;
+    border: 1px solid #374151;
+}
+
+#reset-btn {
+    margin-top: 30px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#reset-btn:hover {
+    background: #b91c1c;
+}
